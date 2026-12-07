@@ -1,0 +1,228 @@
+
+/* =====================================
+   FINTRACK PRO - TRANSACTIONS
+===================================== */
+
+/* ADD TRANSACTION FORM */
+
+.transaction-form-section {
+    background: white;
+    padding: 26px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 35px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 13px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #FAFBFC;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.form-group input::placeholder {
+    color: #AAB4C2;
+}
+
+.submit-btn {
+    margin-top: 22px;
+    min-width: 180px;
+    min-height: 44px;
+}
+
+/* TRANSACTION HISTORY */
+
+.transactions-section {
+    background: white;
+    padding: 26px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* CONTROLS */
+
+.transaction-controls {
+    display: grid;
+    grid-template-columns: minmax(180px, 1.5fr) 1fr 1fr auto;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.transaction-controls input,
+.transaction-controls select {
+    min-width: 0;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #FAFBFC;
+    color: var(--text);
+    font-size: 12px;
+}
+
+.transaction-controls input::placeholder {
+    color: #AAB4C2;
+}
+
+/* EXPORT BUTTON */
+
+.export-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.export-btn:hover {
+    background: var(--primary-light);
+    transform: translateY(-2px);
+}
+
+/* TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+thead {
+    background: #F7F9FC;
+}
+
+th {
+    padding: 15px 13px;
+    text-align: left;
+    color: #78869B;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--border);
+}
+
+td {
+    padding: 16px 13px;
+    font-size: 12px;
+    color: var(--text);
+    border-bottom: 1px solid #F0F2F5;
+    vertical-align: middle;
+}
+
+tbody tr {
+    transition: background 0.2s;
+}
+
+tbody tr:hover {
+    background: #FAFCFE;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* EMPTY MESSAGE */
+
+.empty-message {
+    text-align: center;
+    padding: 35px 15px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* TRANSACTION TYPE */
+
+.type-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.type-income {
+    background: var(--success-bg);
+    color: var(--success);
+}
+
+.type-expense {
+    background: var(--danger-bg);
+    color: var(--danger);
+}
+
+/* AMOUNT */
+
+.amount-income {
+    color: var(--success);
+    font-weight: 700;
+}
+
+.amount-expense {
+    color: var(--danger);
+    font-weight: 700;
+}
+
+/* DELETE BUTTON */
+
+.delete-btn {
+    background: #FFF0F0;
+    color: var(--danger);
+    border: none;
+    border-radius: 7px;
+    padding: 7px 11px;
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    background: var(--danger);
+    color: white;
+}
+
+/* CATEGORY BADGE */
+
+.category-badge {
+    display: inline-block;
+    background: #EEF2F7;
+    color: #526176;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 600;
+}
