@@ -1,3 +1,8 @@
+<img width="1515" height="567" alt="Screenshot 2026-12-16 213931" src="https://github.com/user-attachments/assets/188537cc-2fc8-4b08-a745-de491aeae6df" />
+<img width="1898" height="685" alt="Screenshot 2026-12-16 213958" src="https://github.com/user-attachments/assets/dd7fe921-00ab-4166-af73-57a249b120e7" />
+<img width="1097" height="402" alt="Screenshot 2026-12-16 214012" src="https://github.com/user-attachments/assets/e6d18f42-9c9f-4628-9be4-6d164ea66b2d" />
+<img width="1905" height="407" alt="Screenshot 2026-12-16 214030" src="https://github.com/user-attachments/assets/7c1a2236-2728-4212-940b-f7924dcf00a0" />
+
 # 💰 FinTrack – Personal Expense Tracker
 
 **FinTrack** is a professional and user-friendly personal expense tracking web application designed to help users manage their daily income and expenses efficiently.
