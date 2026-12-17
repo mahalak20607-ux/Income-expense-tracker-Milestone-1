@@ -79,6 +79,7 @@ The main objective of FinTrack is to provide an easy and efficient way to manage
 - Cloud-based data storage.
 
 ## 👩‍💻 Developer
+Mahalakshmi S
 
 **Developed as part of the She Builds Project.**
 
